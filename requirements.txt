@@ -1,1 +1,4 @@
 apache-airflow-providers-snowflake
+sentence-transformers==3.1.1
+pinecone==5.3.1
+

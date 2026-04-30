@@ -1,0 +1,5 @@
+[
+  {"id": "1", "text": "Airflow is used for workflow orchestration."},
+  {"id": "2", "text": "Pinecone is a vector database."},
+  {"id": "3", "text": "Sentence transformers create embeddings."}
+]
